@@ -1,0 +1,25 @@
+double-entry-ledger-fraud-engine/
+├── pom.xml
+├── README.md
+└── src/
+    └── main/
+        ├── java/com/ledgerengine/
+        │   ├── LedgerFraudEngineApplication.java
+        │   ├── config/
+        │   │   └── GlobalExceptionHandler.java
+        │   ├── controller/
+        │   │   └── LedgerController.java
+        │   ├── dto/
+        │   │   ├── AccountRequest.java
+        │   │   ├── TransferRequest.java
+        │   │   └── TransferResponse.java
+        │   ├── model/
+        │   │   ├── Account.java
+        │   │   └── FraudAlert.java
+        │   ├── repository/
+        │   │   └── LedgerRepository.java
+        │   └── service/
+        │       └── LedgerService.java
+        └── resources/
+            ├── application.yml
+            └── schema.sql

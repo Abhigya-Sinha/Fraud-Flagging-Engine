@@ -1,0 +1,15 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/ledger_db
+    username: postgres
+    password: your_password
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:schema.sql
+
+ledger:
+  fraud:
+    high-amount-threshold: 50000.00
+    velocity-window-minutes: 5
+    max-tx-in-window: 3
